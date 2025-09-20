@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moissanite Tassel Earring S925 Sterling Silver 0.6cttw Flower Eardrops - Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img" src="https://i.imgur.com/pbuOcW3.jpeg" alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Moissanite Tassel Earring S925 Sterling Silver 0.6cttw Flower Eardrops</h1>
+            <p>Moissanite Tassel Earrings in S925 Sterling Silver 0.6cttw – Elegant and eye-catching, these flower
+                eardrops feature sparkling 0.6cttw moissanite stones that radiate brilliance. Crafted from high-quality
+                S925 sterling silver, the floral design is paired with delicate tassels for a graceful, feminine touch.
+                Perfect as statement moissanite earrings, bridal jewelry, or a thoughtful gift, these sterling silver
+                flower drop earrings bring timeless charm and modern elegance to any outfit.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_ooDZcFL'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae01.alicdn.com/kf/S64a204b38f654c998ef9fdf5f4013c5cr.png", "https://i.imgur.com/UDIxQYc.jpeg", "https://ae01.alicdn.com/kf/S5e88889baf95492a8f6a576ae77049966.jpg", "https://ae01.alicdn.com/kf/Sf07bf58cb50c4e10b4d8fefb9b54b34fw.png", "https://ae01.alicdn.com/kf/S0cb883b15a6c48fdb56f1bc774643d2fg.jpg"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

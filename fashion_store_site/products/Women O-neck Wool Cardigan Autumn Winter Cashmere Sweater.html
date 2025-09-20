@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Women O-neck Wool Cardigan Autumn Winter Cashmere Sweater- Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img" src="https://ae01.alicdn.com/kf/S3cbdaf682a284e9fb867da7e8965c140a.jpg"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Women O-neck Wool Cardigan Autumn Winter Cashmere Sweater</h1>
+            <p>Women’s O-neck wool cardigan crafted with soft cashmere for warmth and comfort. Perfect for autumn and
+                winter, this elegant sweater adds timeless style to casual and office outfits.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_oDAIVIf'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae01.alicdn.com/kf/S3cbdaf682a284e9fb867da7e8965c140a.jpg", "https://ae01.alicdn.com/kf/S14b14b9189a248caba36ff45a54eab595.jpg", "https://ae01.alicdn.com/kf/Sc016a6096da644cc83d080108ec7d844t.jpg", "https://ae01.alicdn.com/kf/Sa46de72883064eaa88214fef98a98cc0r.jpg", "https://ae01.alicdn.com/kf/S7003e0b77b4b4046a34400a85534a0e6Y.jpg", "https://ae01.alicdn.com/kf/Sa82c095815224c1db28e3589d46a6e64e.jpg", "https://ae01.alicdn.com/kf/Sea3450411d0a4d0697d5c97c9a40384aB.jpg", "https://ae01.alicdn.com/kf/S1758e9580ba84c589a8bdc078b7731f6h.jpg", "https://ae01.alicdn.com/kf/Sb05073d3683f405199cc49d992e91316W.jpg", "https://ae01.alicdn.com/kf/S0c0fdce6605e40578a902ee04270e10fd.jpg", "https://ae01.alicdn.com/kf/Se06baf6a8a5c485a945abe0869f38197q.jpg"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

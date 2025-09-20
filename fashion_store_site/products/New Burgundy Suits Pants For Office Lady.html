@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> New Burgundy Suits Pants For Office Lady- Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img"
+                src="https://ae-pic-a1.aliexpress-media.com/kf/S9b78f38e94fa4a3084babe7ef6a5f26bO.jpg_960x960q75.jpg_.avif"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>New Burgundy Suits Pants For Office Lady</h1>
+            <p>Discover new burgundy suit pants for office ladies, designed to combine elegance and professionalism with
+                modern style. Crafted from quality fabric, these tailored pants offer a flattering fit, making them
+                perfect for business meetings, office wear, or smart casual occasions.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_oCWOcpT'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae-pic-a1.aliexpress-media.com/kf/S9b78f38e94fa4a3084babe7ef6a5f26bO.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Sa3455020be984f21b0ef82055626610bT.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S2475effc1b574ea393e8bdbba4f54c07W.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S923cd853949743e19a32e8caae50c042Y.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Se79f3ad836a040fa98632ea0258a31fbb.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Sad91a3d6c18346798f0b279ececa4136w.jpg_960x960q75.jpg_.avif"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Search Results - Neaty Style Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ✅ Logo + Search bar -->
+    <div class="header-top">
+        <div class="brand">
+            <img src="https://i.imgur.com/fSg4QCG.png" alt="Logo">
+        </div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+
+    <!-- ✅ Navigation bar -->
+    <nav>
+        <div class="nav-inner">
+            <a href="home.html">Home</a>
+            <a href="jewelry.html">Jewelry</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="summer.html">Summer</a>
+            <a href="fall.html">Fall</a>
+            <a href="sport.html">Sport</a>
+            <a href="party.html">Party</a>
+            <a href="casual.html">Casual</a>
+            <a href="classic.html">Classic</a>
+            <a href="about.html">About Us</a>
+        </div>
+    </nav>
+
+    <!-- ✅ نتائج البحث -->
+    <main>
+        <section class="products search-results-container"></section>
+    </main>
+
+    <!-- ✅ JS -->
+    <script src="search.js"></script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>

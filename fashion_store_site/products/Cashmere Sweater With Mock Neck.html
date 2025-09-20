@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Cashmere Sweater With Mock Neck- Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img" src="https://i.imgur.com/WeCsSDv.jpeg" alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Cashmere Sweater With Mock Neck</h1>
+            <p>Luxurious cashmere sweater with a classic mock neck, offering softness, warmth, and timeless elegance.
+                Perfect for layering in fall and winter, this versatile knitwear pairs effortlessly with jeans, skirts,
+                or tailored pants.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_omuPtvl'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae01.alicdn.com/kf/S6128050270fd4349a5c02e93e74e0194a.jpg", "https://ae01.alicdn.com/kf/Sf6773e9e64924383b2fb5f4cc80d08c3Z.jpg", "https://ae01.alicdn.com/kf/S4851d571b7a045b0b568814481738280R.jpg", "https://ae01.alicdn.com/kf/S6bc85218b5664e90816985eb46e94c06s.jpg", "https://ae01.alicdn.com/kf/Sa42645eb081e4712ac6e5685419998e8o.jpg", "https://ae01.alicdn.com/kf/S51179376b2d349e1a6f82c8b83409da0F.jpg", "https://ae01.alicdn.com/kf/Sc6404a4757284677a80ad918c2986b35K.jpg", "https://ae01.alicdn.com/kf/Sd70f2c4e737e42d4a987c34f27e8359fR.jpg", "https://ae01.alicdn.com/kf/Scbf42fd430d24886832401bdd0f653bfk.jpg", "https://ae01.alicdn.com/kf/S7cdeb13a6627429f92abf7914d5ec788C.jpg"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

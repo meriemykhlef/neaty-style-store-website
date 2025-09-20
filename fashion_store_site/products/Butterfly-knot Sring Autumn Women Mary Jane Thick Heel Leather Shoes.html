@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Butterfly-knot Sring Autumn Women Mary Jane Thick Heel Leather Shoes - Neaty Style Store</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <div class="header-top">
+    <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+    <form class="search-bar" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="Search products...">
+      <button type="submit">Search</button>
+      <span class="clear-btn">×</span>
+    </form>
+  </div>
+  <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+  <nav>
+    <div class="nav-inner">
+      <a href="../home.html">Home</a>
+      <a href="../jewelry.html">Jewelry</a>
+      <a href="../shoes.html">Shoes</a>
+      <a href="../summer.html">Summer</a>
+      <a href="../fall.html">Fall</a>
+      <a href="../sport.html">Sport</a>
+      <a href="../party.html">Party</a>
+      <a href="../casual.html">Casual</a>
+      <a href="../classic.html">Classic</a>
+      <a href="../about.html">About Us</a>
+    </div>
+  </nav>
+  <main class="product-page">
+    <section class="slider" id="brown-slider">
+      <button class="arrow prev" onclick="brownPrev()">‹</button>
+      <img id="brown-img" src="https://i.imgur.com/i9JZfzU.png" alt="Brown Shoes image">
+      <button class="arrow next" onclick="brownNext()">›</button>
+    </section>
+    <aside class="product-info">
+      <h1>Butterfly-knot Sring Autumn Women Mary Jane Thick Heel Leather Shoes</h1>
+      <p>Butterfly-Knot Spring Autumn Women’s Mary Jane Thick Heel Leather Shoes – Stylish and comfortable, these Mary
+        Jane shoes feature a charming butterfly-knot design and a sturdy thick heel for all-day wear. Crafted from
+        high-quality leather, they offer durability and elegance for both casual and semi-formal outfits. Perfect as
+        vintage-inspired Mary Jane heels, spring and autumn dress shoes, or versatile leather footwear, they combine
+        classic style with modern comfort.</p>
+      <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_oo408j7'">Shop
+        Now</button>
+    </aside>
+  </main>
+  <script>
+    const brownImages = ["https://ae-pic-a1.aliexpress-media.com/kf/Sefe3e2bdb9774a37a5944c0c27073d7ci.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/Sc5b37bd9552a4109b959a3c204a53bfdj.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/Sc25736bcff84462e96f61d34e95d85abV.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/S4a8cbfb55dff47e7bf99de074bdc0e9bI.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/S46ca9836599045ceb28ed9500fcae7eb8.jpg_960x960q75.jpg"];
+    let brownIndex = 0;
+    function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+    function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+    function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+  </script>
+  <footer>
+    <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+    <div class="footer-container">
+      <a href="mailto:neatystyle@gmail.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+      </a>
+      <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+      </a>
+      <a href="https://pin.it/28angcc08" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+      </a>
+    </div>
+  </footer>
+  <script src="../search.js"></script>
+</body>
+
+</html>

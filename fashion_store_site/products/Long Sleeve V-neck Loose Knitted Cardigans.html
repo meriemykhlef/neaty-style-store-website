@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Long Sleeve V-neck Loose Knitted Cardigans - Neaty Style Store
+    </title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img" src="https://ae03.alicdn.com/kf/Sd6eda75f08334dafa33e391bc2407ce0t.jpg"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Long Sleeve V-neck Loose Knitted Cardigans</h1>
+            <p>Long sleeve V-neck loose knitted cardigans for women, designed with a soft, cozy fabric and relaxed fit.
+                Perfect for layering in spring, autumn, or winter, this versatile cardigan adds effortless style to
+                casual and office outfits.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_onWSlkl'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae03.alicdn.com/kf/Sd6eda75f08334dafa33e391bc2407ce0t.jpg", "https://ae03.alicdn.com/kf/S661738254ceb482f9c3fbd72a1291449h.jpg", "https://ae03.alicdn.com/kf/S600695bba2e34cb8a965ef825d61242cm.jpg", "https://ae03.alicdn.com/kf/S31ae89cc278649b6974c7e2ec2ebaa40H.jpg", "https://ae03.alicdn.com/kf/Scd3a1521bcb3427d8a7f504e68d3ffebo.jpg"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+    </footer>
+    <script src="../search.js"></script>

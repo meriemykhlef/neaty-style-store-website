@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Soft Hooded Long Sleeves Hoodies - Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img"
+                src="https://ae-pic-a1.aliexpress-media.com/kf/S6cdbdfc3255c4bd8b64db9335783f09eD.jpg_960x960q75.jpg_.avif"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Soft Hooded Long Sleeves Hoodies</h1>
+            <p>Discover soft hooded long sleeve hoodies, designed for warmth and everyday comfort. With their cozy
+                fabric and relaxed fit, these versatile hoodies are perfect for lounging, casual outings, or layering in
+                any season.
+            </p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_opz9KnJ'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae-pic-a1.aliexpress-media.com/kf/S6cdbdfc3255c4bd8b64db9335783f09eD.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S08afde438f304eb9852db33e83dbd6a93.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S7d7adb88f9064337b91fca493b55331eM.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S3ed1969ed78942cdbbd802e2a2e71ba3O.jpg_960x960q75.jpg_.avif", "https://ae01.alicdn.com/kf/S7bcfba67358944b280c2a71db50d642cH.jpg", 'https://ae01.alicdn.com/kf/S86ceed66f9b842c097329eec78aa0de2i.jpg', 'https://ae01.alicdn.com/kf/Sc136ed2dfe5e4021ab3c4647fe70d4e5N.jpg', "https://ae01.alicdn.com/kf/S614c80c1d7cb43b6be217fd34dd84e49G.jpg"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

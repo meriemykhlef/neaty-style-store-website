@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black Brown Vintage Flats Shoes - Neaty Style Store</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <div class="header-top">
+    <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+    <form class="search-bar" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="Search products...">
+      <button type="submit">Search</button>
+      <span class="clear-btn">×</span>
+    </form>
+  </div>
+  <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+  <nav>
+    <div class="nav-inner">
+      <a href="../home.html">Home</a>
+      <a href="../jewelry.html">Jewelry</a>
+      <a href="../shoes.html">Shoes</a>
+      <a href="../summer.html">Summer</a>
+      <a href="../fall.html">Fall</a>
+      <a href="../sport.html">Sport</a>
+      <a href="../party.html">Party</a>
+      <a href="../casual.html">Casual</a>
+      <a href="../classic.html">Classic</a>
+      <a href="../about.html">About Us</a>
+    </div>
+  </nav>
+  <main class="product-page">
+    <section class="slider" id="brown-slider">
+      <button class="arrow prev" onclick="brownPrev()">‹</button>
+      <img id="brown-img" src="https://i.imgur.com/bjhGk0g.jpeg" alt="Brown Shoes image">
+      <button class="arrow next" onclick="brownNext()">›</button>
+    </section>
+    <aside class="product-info">
+      <h1>Black Brown Vintage Flats Shoes</h1>
+      <p>Black Brown Vintage Flat Shoes – Timeless and versatile, these vintage-inspired flats feature a classic black
+        and brown color combination that pairs effortlessly with any outfit. Crafted from high-quality materials for
+        durability and comfort, they are perfect as everyday casual shoes, retro-style flats, or elegant work shoes.
+        Ideal for those who appreciate vintage fashion, these flats offer a blend of classic charm and modern
+        practicality.</p>
+      <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_oCcHXt3'">Shop
+        Now</button>
+    </aside>
+  </main>
+  <script>
+    const brownImages = ["https://ae-pic-a1.aliexpress-media.com/kf/S7ac041302dbd40e98cae251b1aec817ay.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/S530c67a3b1d74608ba2febe0b24f4266G.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/S7c4396fa438943d38a1954fc2c0d9c4e7.jpg_960x960q75.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/S5bc2d9987f9b480d93fdc88333221396w.jpg_960x960q75.jpg"];
+    let brownIndex = 0;
+    function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+    function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+    function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+  </script>
+  <footer>
+    <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+    <div class="footer-container">
+      <a href="mailto:neatystyle@gmail.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+      </a>
+      <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+      </a>
+      <a href="https://pin.it/28angcc08" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+      </a>
+    </div>
+  </footer>
+  <script src="../search.js"></script>
+</body>
+
+</html>

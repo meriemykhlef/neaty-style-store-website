@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Low Heel Round Head Mary Jane Shoes- Neaty Style Store</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <div class="header-top">
+    <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+    <form class="search-bar" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="Search products...">
+      <button type="submit">Search</button>
+      <span class="clear-btn">×</span>
+    </form>
+  </div>
+  <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+  <nav>
+    <div class="nav-inner">
+      <a href="../home.html">Home</a>
+      <a href="../jewelry.html">Jewelry</a>
+      <a href="../shoes.html">Shoes</a>
+      <a href="../summer.html">Summer</a>
+      <a href="../fall.html">Fall</a>
+      <a href="../sport.html">Sport</a>
+      <a href="../party.html">Party</a>
+      <a href="../casual.html">Casual</a>
+      <a href="../classic.html">Classic</a>
+      <a href="../about.html">About Us</a>
+    </div>
+  </nav>
+  <main class="product-page">
+    <section class="slider" id="white-slider">
+      <button class="arrow prev" onclick="whitePrev()">‹</button>
+      <img id="white-img" src="https://i.imgur.com/BizEjKF.png" alt="White Shoes image">
+      <button class="arrow next" onclick="whiteNext()">›</button>
+    </section>
+    <aside class="product-info">
+      <h1>Low Heel Round Head Mary Jane Shoes</h1>
+      <p>Enjoy classic charm and comfort with our Low Heel Round Head Mary Jane Shoes for women. Featuring a rounded
+        toe, secure single strap, and supportive low heel, these versatile shoes are perfect for work, shopping, or
+        casual strolls. Made from high-quality materials, they offer lasting durability, easy wear, and timeless style
+        for everyday outfits.</p>
+      <button class="btn" id="white-shop" onclick="location.href='https://s.click.aliexpress.com/e/_okRSGx3'">Shop
+        Now</button>
+    </aside>
+  </main>
+  <script>
+    const whiteImages = ["https://ae01.alicdn.com/kf/S182e9c2542e14d6fb51654daec488a16q.jpg?width=750&height=771&hash=1521", "https://ae01.alicdn.com/kf/Scf26b38be6be4369a967a1b19cd8bf9fR.jpg?width=750&height=764&hash=1514", "https://ae01.alicdn.com/kf/Sed710002716847059c6a1e69748f8de6A.jpg", "https://ae01.alicdn.com/kf/S1a535fdf5c8847de9c63bee6ca7f0b8et.jpg", "https://ae01.alicdn.com/kf/S89dcf27953064f6b800bb651b40bdb81m.jpg", "https://ae01.alicdn.com/kf/Sc52583c07a33459eb72a53d988739d12w.jpg", "https://ae01.alicdn.com/kf/S3785db4a423d4a0b86f549478598e0bfD.jpg", "https://ae01.alicdn.com/kf/S476a7bdcdd904be1bbeb1e28252497a92.jpg"
+    ];
+    let whiteIndex = 0;
+    function whiteShow() { document.getElementById("white-img").src = whiteImages[whiteIndex]; }
+    function whitePrev() { whiteIndex = (whiteIndex - 1 + whiteImages.length) % whiteImages.length; whiteShow(); }
+    function whiteNext() { whiteIndex = (whiteIndex + 1) % whiteImages.length; whiteShow(); }
+  </script>
+  <footer>
+    <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+    <div class="footer-container">
+      <a href="mailto:neatystyle@gmail.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+      </a>
+      <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+      </a>
+      <a href="https://pin.it/28angcc08" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+      </a>
+    </div>
+  </footer>
+  <script src="../search.js"></script>
+</body>
+
+</html>

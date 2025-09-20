@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Leather Shoulder Bag Purse for Women - Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img" src="https://ae01.alicdn.com/kf/Sbd630b9e03874ee685ae13a6c870516cr.jpg"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Leather Shoulder Bag Purse for Women</h1>
+            <p>Discover a stylish leather shoulder bag purse for women, combining elegance, durability, and
+                practicality. Designed with premium materials, this versatile bag is perfect for daily use, casual
+                outings, or formal occasions, offering both fashion and functionality.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_oDysXHB'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae01.alicdn.com/kf/Sbd630b9e03874ee685ae13a6c870516cr.jpg", "https://ae01.alicdn.com/kf/S9ffbd80ae96242e8bce646500b74d889V.jpg", "https://ae01.alicdn.com/kf/S4e0842b50c074157a03bd847c3bad139X.jpg", "https://ae01.alicdn.com/kf/S5f58dcaa50c644c48aad584c74614ce0D.jpg", "https://ae01.alicdn.com/kf/S97af38d5c5da4608898df2be7e658b730.jpg", "https://ae01.alicdn.com/kf/Sb6893b44fab8476d95960806cedd7d111.jpg", "https://ae01.alicdn.com/kf/Sa6eff6784b6140bc9021a85692da18191.jpg", "https://ae01.alicdn.com/kf/S5cbcf8a758dc4267afc8587845fc27a2x.jpg", "https://ae01.alicdn.com/kf/S5894108d03294ef98e7f18d7a9c540c39.jpg", "https://ae01.alicdn.com/kf/S0486a1c1cd8449fe86b9a2ff1cc9d04bR.jpg"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

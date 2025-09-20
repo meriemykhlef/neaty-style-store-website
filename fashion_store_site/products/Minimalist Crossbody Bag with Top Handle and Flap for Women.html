@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Minimalist Crossbody Bag with Top Handle and Flap for Women - Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img"
+                src="https://ae-pic-a1.aliexpress-media.com/kf/S7b664e78f60a403bae8799c73c92903ff.jpg_960x960q75.jpg_.avif"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Minimalist Crossbody Bag with Top Handle and Flap for Women</h1>
+            <p>Discover the minimalist crossbody bag with top handle and flap for women, a sleek accessory that blends
+                style with practicality. Lightweight and versatile, this bag is perfect for daily use, travel, or
+                elevating casual and office outfits with a modern touch.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_opyy2S9'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae-pic-a1.aliexpress-media.com/kf/S7b664e78f60a403bae8799c73c92903ff.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S2d8c1f6dfd194e4181706f9d5a85b6dbd.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Sa1131dce3fdf4c6ab028d412af2a7b6e5.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S89a17aaff8e146f4b189310c6bccd7e74.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S6b45f2f461684832b7c42e6f3023e24b3.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Saadcaf9854ea4b73a7f33fa7a8b9a986B.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Sb91009b87df5447f853e8a7042f340b2F.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S0ee59f4e7c95454babd60a05d314577da.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S01d16a01050042f0bf3379afceb9c482g.jpg_220x220q75.jpg_.avif"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

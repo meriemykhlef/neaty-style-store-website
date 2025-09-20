@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Office Dress- Neaty Style Store</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="header-top">
+        <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+        <form class="search-bar" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Search products...">
+            <button type="submit">Search</button>
+            <span class="clear-btn">×</span>
+        </form>
+    </div>
+    <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+    <nav>
+        <div class="nav-inner">
+            <a href="../home.html">Home</a>
+            <a href="../jewelry.html">Jewelry</a>
+            <a href="../shoes.html">Shoes</a>
+            <a href="../summer.html">Summer</a>
+            <a href="../fall.html">Fall</a>
+            <a href="../sport.html">Sport</a>
+            <a href="../party.html">Party</a>
+            <a href="../casual.html">Casual</a>
+            <a href="../classic.html">Classic</a>
+            <a href="../about.html">About Us</a>
+        </div>
+    </nav>
+    <main class="product-page">
+        <section class="slider" id="brown-slider">
+            <button class="arrow prev" onclick="brownPrev()">‹</button>
+            <img id="brown-img"
+                src="https://ae-pic-a1.aliexpress-media.com/kf/S7da1fa3b35a74a18a70cafce89ff9947Y.jpg_960x960q75.jpg_.avif"
+                alt="Brown Shoes image">
+            <button class="arrow next" onclick="brownNext()">›</button>
+        </section>
+        <aside class="product-info">
+            <h1>Office Dress</h1>
+            <p>Discover the office dress, a perfect blend of elegance and professionalism designed for modern working
+                women. With its tailored fit and versatile style, this dress is ideal for business meetings, office
+                wear, or smart casual occasions.</p>
+            <button class="btn" id="brown-shop" onclick="location.href='https://s.click.aliexpress.com/e/_oD8BHgH'">Shop
+                Now</button>
+        </aside>
+    </main>
+    <script>
+        const brownImages = ["https://ae-pic-a1.aliexpress-media.com/kf/S7da1fa3b35a74a18a70cafce89ff9947Y.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S49d695d8fa5349c5a873af13d4d0f6cc9.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/Sd45a68357fb741709267106569de394fZ.jpg_960x960q75.jpg_.avif", "https://ae01.alicdn.com/kf/S624e12df6e4f475395c689b18dee893d5.jpg", "https://ae01.alicdn.com/kf/Sc6fec6eed01c4de09fde300d8244495et.jpg", "https://ae01.alicdn.com/kf/Sea34a7a384a24b548563abad2fa36a562.jpg", "https://ae01.alicdn.com/kf/Sa185ea07273d402390a52132f56997c7x.jpg", "https://ae01.alicdn.com/kf/S9f76a2a754dc4c5fb866a1f1e241b8f0g.jpg", "https://ae-pic-a1.aliexpress-media.com/kf/S7d04959cd49d4336b4befe4ef7f799eey.jpg_960x960q75.jpg_.avif", "https://ae-pic-a1.aliexpress-media.com/kf/S78923e5a603647c8a091e320187b141ba.jpg_960x960q75.jpg_.avif"];
+        let brownIndex = 0;
+        function brownShow() { document.getElementById("brown-img").src = brownImages[brownIndex]; }
+        function brownPrev() { brownIndex = (brownIndex - 1 + brownImages.length) % brownImages.length; brownShow(); }
+        function brownNext() { brownIndex = (brownIndex + 1) % brownImages.length; brownShow(); }
+    </script>
+    <footer>
+        <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+        <div class="footer-container">
+            <a href="mailto:neatystyle@gmail.com" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+            </a>
+            <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://pin.it/28angcc08" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+            </a>
+        </div>
+
+    </footer>
+    <script src="../search.js"></script>
+</body>
+
+</html>

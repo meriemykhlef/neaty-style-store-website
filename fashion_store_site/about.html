@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us - Neaty Style Store</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    p {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-size: 25px;
+    }
+
+    h1 {
+      font-family: "Times New Roman", serif;
+      font-size: 32px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header-top">
+    <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+    <form class="search-bar" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="Search products...">
+      <button type="submit">Search</button>
+      <span class="clear-btn">×</span>
+    </form>
+
+    <section class="products search-results-container"></section>
+
+  </div>
+  <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+  <nav>
+    <div class="nav-inner">
+      <a href="home.html">Home</a>
+      <a href="jewelry.html">Jewelry</a>
+      <a href="shoes.html">Shoes</a>
+      <a href="summer.html">Summer</a>
+      <a href="fall.html">Fall</a>
+      <a href="sport.html">Sport</a>
+      <a href="party.html">Party</a>
+      <a href="casual.html">Casual</a>
+      <a href="classic.html">Classic</a>
+      <a href="about.html">About Us</a>
+    </div>
+  </nav>
+  <main class="page">
+    <div class="section">
+      <h1>About Us</h1>
+      <p>Welcome! I’m Meriem, and I created this space to help you discover stylish clothes and beautiful jewelry
+        from trusted international platforms like AliExpress and more. I know how overwhelming online shopping can
+        feel—with endless choices, different sellers, and varying prices. That’s why I handpick pieces that combine
+        quality, affordability, and trend, making it easier for you to find items you’ll truly love.<br><br>
+
+        This website is more than just a product list—it’s a guide. I focus on curating fashion and jewelry that fit
+        different tastes, occasions, and budgets, so you don’t have to spend hours searching. Whether you’re looking for
+        the latest wardrobe essentials or elegant accessories to complete your look, you’ll find recommendations here
+        that save you time and money. <br><br>
+
+        I believe style should be accessible to everyone, and my goal is to connect you with the best deals while
+        keeping things simple, transparent, and enjoyable.</p>
+    </div>
+  </main>
+  <footer>
+    <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+    <div class="footer-container">
+      <a href="mailto:neatystyle@gmail.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+      </a>
+      <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+      </a>
+      <a href="https://pin.it/28angcc08" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+      </a>
+    </div>
+  </footer>
+
+  <script src="search.js"></script>
+
+
+</body>
+
+</html>

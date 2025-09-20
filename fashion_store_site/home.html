@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - Neaty Style Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="header-top">
+    <div class="brand"><img src="https://i.imgur.com/fSg4QCG.png" alt="Logo"></div>
+    <form class="search-bar" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="Search products...">
+      <button type="submit">Search</button>
+      <span class="clear-btn">×</span>
+    </form>
+  </div>
+  <div class="menu-toggle" onclick="document.querySelector('.nav-inner').classList.toggle('show')">☰ Menu</div>
+  <nav>
+    <div class="nav-inner">
+      <a href="home.html">Home</a>
+      <a href="jewelry.html">Jewelry</a>
+      <a href="shoes.html">Shoes</a>
+      <a href="summer.html">Summer</a>
+      <a href="fall.html">Fall</a>
+      <a href="sport.html">Sport</a>
+      <a href="party.html">Party</a>
+      <a href="casual.html">Casual</a>
+      <a href="classic.html">Classic</a>
+      <a href="about.html">About Us</a>
+    </div>
+  </nav>
+  <header class="hero" style="background-image:url('https://images.pexels.com/photos/974911/pexels-photo-974911.jpeg')">
+    <h1>All The Way To Your Best Look</h1>
+  </header>
+
+  <div class="categories">
+    <a href="shoes.html" class="category">
+      <img src="https://i.imgur.com/Ld1YyXj.jpeg" alt="Shoes">
+      <p>Shoes</p>
+    </a>
+    <a href="jewelry.html" class="category">
+      <img src="https://ae01.alicdn.com/kf/Se38227abf4a948a58ae8f5feacb696c4Q.jpg" alt="Jewelry">
+      <p>Jewelry</p>
+    </a>
+
+    <a href="fall.html" class="category">
+      <img src="https://i.imgur.com/WeCsSDv.jpeg" alt="Fall">
+      <p>Fall</p>
+    </a>
+
+    <a href="casual.html" class="category">
+      <img src="https://i.imgur.com/W3gLc6c.jpeg" alt="Casual">
+      <p>Casual</p>
+    </a>
+
+    <a href="classic.html" class="category">
+      <img src="https://i.imgur.com/WfDFuQW.jpeg" alt="Classic">
+      <p>Classic</p>
+    </a>
+    <a href="sport.html" class="category">
+      <img src="https://i.imgur.com/oLdfDg2.jpeg" alt="Sport">
+      <p>Sport</p>
+    </a>
+  </div>
+
+  <footer>
+    <p class="footer-text">© 2025 Neaty Style Store - All Rights Reserved</p>
+    <div class="footer-container">
+      <a href="mailto:neatystyle@gmail.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon">
+      </a>
+      <a href="https://www.instagram.com/neaty._.style?igsh=YjNna2pibXd0MWt5" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="icon">
+      </a>
+      <a href="https://pin.it/28angcc08" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145808.png" alt="Pinterest" class="icon">
+      </a>
+    </div>
+  </footer>
+  <script src="search.js"></script>
+</body>
+
+</html>
